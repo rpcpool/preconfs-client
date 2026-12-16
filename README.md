@@ -57,7 +57,7 @@ cargo run -p preconfs-example -- --endpoint https://preconfs.rpcpool.com \
   preconfs subscription. The server answers nothing without it, version
   and health checks included.
 - A stream serves one feed in one region. Harmonic regions: ams, ewr, fra,
-  lon, tyo, sgp, slc. BAM regions: `Feed::Bam.regions()` lists them.
+  fra2, lon, tyo, sgp, slc. BAM regions: `Feed::Bam.regions()` lists them.
 
 ## Filters
 

@@ -13,6 +13,20 @@ All notable changes to the crates in this repository.
 
 ## Unreleased
 
+## proto-v0.4.0, client-v0.5.0 - 2026-12-16
+
+### Added
+- `HARMONIC_REGION_FRA2` (value 8) on `HarmonicRegion`, and the region name
+  `fra2`: `Region::parse(Feed::Harmonic, "fra2")` and `harmonic:fra2`.
+  Harmonic runs a second block engine in Frankfurt, and the leaders
+  attached to it appear only in this region. `fra` is unchanged. A server
+  that does not serve `fra2` yet refuses it with the served list.
+
+### Changed
+- `HarmonicRegion` gains a variant, so an exhaustive `match` on it needs a
+  new arm. No wire change for the existing regions.
+- The client depends on proto 0.4.0.
+
 ## client-v0.4.1 - 2026-10-19
 
 ### Changed

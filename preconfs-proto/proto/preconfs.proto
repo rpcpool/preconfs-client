@@ -78,6 +78,7 @@ enum HarmonicRegion {
   HARMONIC_REGION_TYO = 5;
   HARMONIC_REGION_SGP = 6;
   HARMONIC_REGION_SLC = 7;
+  HARMONIC_REGION_FRA2 = 8;
 }
 
 enum BamRegion {
