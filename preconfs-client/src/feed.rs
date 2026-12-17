@@ -58,6 +58,7 @@ const HARMONIC: &[(&str, HarmonicRegion)] = &[
     ("ams", HarmonicRegion::Ams),
     ("ewr", HarmonicRegion::Ewr),
     ("fra", HarmonicRegion::Fra),
+    ("fra2", HarmonicRegion::Fra2),
     ("lon", HarmonicRegion::Lon),
     ("tyo", HarmonicRegion::Tyo),
     ("sgp", HarmonicRegion::Sgp),
@@ -209,7 +210,7 @@ mod tests {
                 assert_eq!(region.to_string().parse::<Region>().unwrap(), region);
             }
         }
-        assert_eq!(Feed::Harmonic.regions().len(), 7);
+        assert_eq!(Feed::Harmonic.regions().len(), 8);
         assert_eq!(Feed::Bam.regions().len(), 15);
     }
 
